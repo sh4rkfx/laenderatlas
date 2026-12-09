@@ -13,6 +13,7 @@ Die App ist rein statisch und läuft auf GitHub Pages. Die Karten liegen als JSO
 | `data/profile.json` | Liste der Profile: `[{"id": "johannes", "name": "Johannes"}, …]` |
 | `data/johannes.json`, `data/elisabeth.json` | Die Karten. Fehlt eine Datei, legt das erste Speichern sie an |
 | `.nojekyll` | Verhindert, dass GitHub Pages die Dateien durch Jekyll schickt |
+| `CHANGELOG.md` | Versionen und Änderungen der App |
 
 ## Einrichten
 
@@ -52,6 +53,10 @@ Der Token bleibt nur im Browser dieses Geräts (`localStorage`). Da beide Tokens
 | Daten aus Prototyp 0.1 übernehmen | Im Prototyp „Daten sichern / laden“ → Text kopieren; hier „Einstellungen“ → Text einfügen → „Übernehmen“ → „Speichern“ |
 
 Nicht gespeicherte Änderungen bleiben als Entwurf im Browser erhalten, auch nach dem Neuladen. Hat ein anderes Gerät derselben Person in der Zwischenzeit gespeichert, lädt die App den neuen Stand und legt die eigenen Änderungen darüber.
+
+## Versionen
+
+Aktuell 0.2.0. Alle Versionen mit ihren Änderungen stehen in [CHANGELOG.md](CHANGELOG.md). Ein Merge auf `main` mit neuer Version im Changelog erzeugt automatisch Tag und GitHub-Release (`.github/workflows/release.yml`). Das Speichern von Karten löst keine neue Version aus.
 
 ## Fachliche Festlegungen
 
